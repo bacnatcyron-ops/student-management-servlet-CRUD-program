@@ -17,14 +17,15 @@ public class DBConnection {
             
            
             Connection conn = DriverManager.getConnection(url, username, password);
-            System.out.println("✅ Database connected!");
+            System.out.println("Database connected!");
             return conn;
             
         } catch (Exception e) {
-            System.out.println("❌ Database connection failed!");
+            System.out.println("Database connection failed!");
             System.out.println("Error: " + e.getMessage());
             e.printStackTrace();
             return null;
         }
     }
+
 }
